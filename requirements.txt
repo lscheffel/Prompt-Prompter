@@ -1,12 +1,12 @@
 # Requisitos do Project Prompt Prompter
 
-Flask==2.3.2
+Flask==3.1.3
 Flask-SQLAlchemy==3.0.5
-Flask-Cors==3.0.10
+Flask-Cors==6.0.0
 pyqt6==6.6.1
 
 # Utilitários adicionais
-requests==2.31.0
+requests==2.32.4
 python-dotenv==1.0.0
 
 # Testes
